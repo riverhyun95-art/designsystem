@@ -1,0 +1,1 @@
+export { CardGridIcon } from './CardGridIcon';

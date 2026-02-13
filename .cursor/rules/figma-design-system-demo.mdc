@@ -1,0 +1,18 @@
+---
+description: When implementing or updating a component from Figma, add or update its demo on DesignSystemPage so the user can visually verify.
+alwaysApply: true
+---
+
+# Design System Page Demo on Figma Component Reflection
+
+When you implement or update a component based on a Figma-selected node:
+
+1. **Component code**: Add or update the component under `src/components/<Name>/`.
+
+2. **Design System page**: In the same change set, update `src/pages/DesignSystemPage.jsx`:
+   - If the component already has a section: add or update **demo block(s)** so new variants/states are visible. Wrap each demo in `CARD_CLASS` and use `CODE_LABEL_CLASS` for labels (e.g. `variant="stacked"`, "Default", "Disabled").
+   - If the component has no section: add an item to `NAV_GROUPS` (Components group) with a stable `id`, then add a `Section` with that `id` and at least one card-wrapped demo that renders the component.
+
+3. **Format**: Use `CARD_CLASS` (or the same card style) for demo blocks; use `CODE_LABEL_CLASS` for variant/state labels when there are multiple demos.
+
+This ensures the user can check every reflected component on the design system page immediately.
