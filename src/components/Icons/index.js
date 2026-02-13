@@ -13,4 +13,13 @@ export {
   PencilIcon,
   PlusIcon,
   BlockIcon,
+  // Card Grid Icons (Landing Page)
+  CodeBoltIcon,
+  PenNibIcon,
+  BarChartIcon,
+  ClipboardIcon,
+  SparklesIcon,
+  UsersIcon,
+  // Logo
+  FigmaLogoIcon,
 } from './SocialIcons';
