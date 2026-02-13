@@ -207,3 +207,88 @@ export function BlockIcon({ className = '', ...rest }) {
     </svg>
   );
 }
+
+/* ── Card Grid Icons (Landing Page) ─────────────────────── */
+
+/** CodeBolt – 프론트엔드 개발 (lightning bolt). */
+export function CodeBoltIcon({ className = '', ...rest }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden {...rest}>
+      <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" />
+    </svg>
+  );
+}
+
+/** PenNib – UX/UI 디자인 (pen tool). */
+export function PenNibIcon({ className = '', ...rest }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden {...rest}>
+      <path d="m17 3 4 4-9 9-5 1 1-5 9-9z" />
+      <path d="m11.4 7.6 5 5" />
+      <path d="M4 21h16" />
+    </svg>
+  );
+}
+
+/** BarChart – 데이터 분석 (bar chart). */
+export function BarChartIcon({ className = '', ...rest }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden {...rest}>
+      <path d="M12 20V10" />
+      <path d="M18 20V4" />
+      <path d="M6 20v-4" />
+    </svg>
+  );
+}
+
+/** Clipboard – 프로덕트 매니지먼트. */
+export function ClipboardIcon({ className = '', ...rest }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden {...rest}>
+      <rect x="8" y="2" width="8" height="4" rx="1" ry="1" />
+      <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+      <path d="M12 11h4" />
+      <path d="M12 16h4" />
+      <path d="M8 11h.01" />
+      <path d="M8 16h.01" />
+    </svg>
+  );
+}
+
+/** Sparkles – 콘텐츠 마케팅 (sparkle). */
+export function SparklesIcon({ className = '', ...rest }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden {...rest}>
+      <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z" />
+      <path d="M5 3v4" />
+      <path d="M19 17v4" />
+      <path d="M3 5h4" />
+      <path d="M17 19h4" />
+    </svg>
+  );
+}
+
+/** Users – 팀 프로젝트 실습 (people group). */
+export function UsersIcon({ className = '', ...rest }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden {...rest}>
+      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+      <circle cx="9" cy="7" r="4" />
+      <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+      <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+    </svg>
+  );
+}
+
+/** Figma Logo – 랜딩페이지 Header/Footer 로고. */
+export function FigmaLogoIcon({ className = '', ...rest }) {
+  return (
+    <svg className={className} viewBox="0 0 24 35" fill="currentColor" aria-hidden {...rest}>
+      <path d="M6 35c3.3 0 6-2.7 6-6v-6H6c-3.3 0-6 2.7-6 6s2.7 6 6 6z" />
+      <path d="M0 17.5c0-3.3 2.7-6 6-6h6v12H6c-3.3 0-6-2.7-6-6z" />
+      <path d="M0 6c0-3.3 2.7-6 6-6h6v12H6C2.7 12 0 9.3 0 6z" />
+      <path d="M12 0h6c3.3 0 6 2.7 6 6s-2.7 6-6 6h-6V0z" />
+      <path d="M24 17.5c0 3.3-2.7 6-6 6s-6-2.7-6-6 2.7-6 6-6 6 2.7 6 6z" />
+    </svg>
+  );
+}
